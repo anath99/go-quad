@@ -37,8 +37,3 @@ func QuadA(x, y int) {
 		}
 	}
 }
-
-func main() {
-	// example from the prompt: width=5, height=3
-	QuadA(5, 3)
-}
