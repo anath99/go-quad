@@ -4,7 +4,6 @@ import "fmt"
 
 func QuadA(x, y int) {
 	if x < 0 || y < 0 {
-		fmt.Print("")
 		return
 	}
 
@@ -33,7 +32,6 @@ func QuadA(x, y int) {
 
 func QuadB(x, y int) {
 	if x < 0 || y < 0 {
-		fmt.Print("")
 		return
 	}
 
@@ -61,6 +59,31 @@ func QuadB(x, y int) {
 }
 
 func QuadC(x, y int) {
+	if x < 0 || y < 0 {
+		return
+	}
+
+	for i := 0; i < y; i++ {
+		for j := 0; j < x; j++ {
+			if i == 0 && (j == 0 || j == x-1) {
+				fmt.Print("A")
+			} else if i == y-1 && (j == 0 || j == x-1) {
+				fmt.Print("C")
+			} else if i == 0 || i == y-1 {
+				fmt.Print("B")
+			} else {
+				if j == 0 || j == x-1 {
+					fmt.Print("B")
+				} else {
+					fmt.Print(" ")
+				}
+			}
+
+			if j == x-1 {
+				fmt.Print("\n")
+			}
+		}
+	}
 }
 
 func QuadD(x, y int) {
