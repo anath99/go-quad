@@ -15,6 +15,10 @@ func main() {
 	quad.QuadA(1, 1)
 	fmt.Println("Testing QuadA with arguments x = 1, y = 5")
 	quad.QuadA(1, 5)
+	fmt.Println("Testing QuadA with arguments x = 0, y = 3")
+	quad.QuadA(0, 3)
+	fmt.Println("Testing QuadA with arguments x = -2, y = 3")
+	quad.QuadA(-2, 3)
 
 	fmt.Println("Testing QuadB with arguments x = 5, y = 3")
 	quad.QuadB(5, 3)
@@ -24,6 +28,10 @@ func main() {
 	quad.QuadB(1, 1)
 	fmt.Println("Testing QuadB with arguments x = 1, y = 5")
 	quad.QuadB(1, 5)
+	fmt.Println("Testing QuadB with arguments x = 0, y = 3")
+	quad.QuadB(0, 3)
+	fmt.Println("Testing QuadB with arguments x = -2, y = 3")
+	quad.QuadB(-2, 3)
 
 	fmt.Println("Testing QuadC with arguments x = 5, y = 3")
 	quad.QuadC(5, 3)
@@ -33,6 +41,10 @@ func main() {
 	quad.QuadC(1, 1)
 	fmt.Println("Testing QuadC with arguments x = 1, y = 5")
 	quad.QuadC(1, 5)
+	fmt.Println("Testing QuadC with arguments x = 0, y = 3")
+	quad.QuadC(0, 3)
+	fmt.Println("Testing QuadC with arguments x = -2, y = 3")
+	quad.QuadC(-2, 3)
 
 	fmt.Println("Testing QuadD with arguments x = 5, y = 3")
 	quad.QuadD(5, 3)
@@ -42,6 +54,10 @@ func main() {
 	quad.QuadD(1, 1)
 	fmt.Println("Testing QuadD with arguments x = 1, y = 5")
 	quad.QuadD(1, 5)
+	fmt.Println("Testing QuadD with arguments x = 0, y = 3")
+	quad.QuadD(0, 3)
+	fmt.Println("Testing QuadD with arguments x = -2, y = 3")
+	quad.QuadD(-2, 3)
 
 	fmt.Println("Testing QuadE with arguments x = 5, y = 3")
 	quad.QuadE(5, 3)
@@ -51,4 +67,8 @@ func main() {
 	quad.QuadE(1, 1)
 	fmt.Println("Testing QuadE with arguments x = 1, y = 5")
 	quad.QuadE(1, 5)
+	fmt.Println("Testing QuadE with arguments x = 0, y = 3")
+	quad.QuadE(0, 3)
+	fmt.Println("Testing QuadE with arguments x = -2, y = 3")
+	quad.QuadE(-2, 3)
 }
