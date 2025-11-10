@@ -28,6 +28,6 @@ Where x and y are positive integers representing the rectangle’s width and hei
 
 ## Authors
 
--anathanasiou
--skamprog
--mantoniou
+- anathanasiou
+- skamprog
+- mantoniou
